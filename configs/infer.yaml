@@ -1,0 +1,19 @@
+sampling:
+  num_timesteps: 700     
+  ddim_steps: 35          
+  batch_size: 8           
+
+checkpoints:
+  diff_prefix: "checkpoints/ckpt_diff/ckpt-31" 
+  up_prefix: "checkpoints/ckpt_up/ckpt-19"
+
+labels:
+  - {id: 1, name: "Consolidation"}
+  - {id: 2, name: "Nodular"}
+  - {id: 3, name: "Emphysema"}
+  - {id: 4, name: "GGO"}
+  - {id: 5, name: "Honeycombing"}
+  - {id: 6, name: "Normal"}
+
+output:
+  root_dir: "output"
