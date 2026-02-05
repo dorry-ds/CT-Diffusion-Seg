@@ -1,9 +1,10 @@
-checkpoints/ckpt_diff/
-checkpoints/ckpt_up/
+!checkpoints/ckpt_diff/
+!checkpoints/ckpt_up/
 *.ckpt
 *.h5
 *.index
 *.data-00000-of-00001
+checkpoint
 
 output/
 
