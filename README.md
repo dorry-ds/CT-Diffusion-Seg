@@ -1,6 +1,6 @@
 # Diffusion-based CT Image Generation & Segmentation Pipeline
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.8+-blue.svg">
+  <img src="https://img.shields.io/badge/Python-3.11+-blue.svg">
   <img src="https://img.shields.io/badge/TensorFlow-2.x-orange.svg">
   <img src="https://img.shields.io/badge/License-MIT-green.svg">
   <img src="https://img.shields.io/badge/Domain-Medical_Imaging-red.svg">
